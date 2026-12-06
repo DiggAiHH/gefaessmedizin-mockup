@@ -78,6 +78,21 @@ th{background:var(--sec); color:var(--main)}
 .knopf span{font-size:.92rem}
 .knopf.notfall{background:var(--signal)}
 .knopf.dunkel{background:var(--ink)}
+.knoepfe.einzeln{grid-template-columns:minmax(0,26rem)}
+.rezeption h2 a,.aktuell h2 a{color:var(--main); text-decoration:none}
+.rezeption h2 a:hover,.aktuell h2 a:hover{text-decoration:underline}
+.klein{font-size:.9rem; color:var(--grey)}
+
+/* Aktuell: GKV-Spargesetz · Hinweis-Box Hausarztvermittlung · Partnerzugang (Reihenfolge wie Live-Startseite 01.12.2026) */
+.aktuell{background:var(--accent-soft); border-left:6px solid var(--accent); border-radius:0 12px 12px 0; padding:1.1rem 1.6rem; margin:1.6rem 0; max-width:72ch}
+.aktuell h2{margin:0 0 .3rem; font-size:1.35rem}
+.aktuell p{margin:.2rem 0}
+.beachten{background:#fdf3e7; border-left:5px solid var(--signal); border-radius:0 12px 12px 0; padding:.9rem 1.2rem; margin:1rem 0; font-size:.95rem}
+.beachten p{margin:.3rem 0}
+.beachten ul{margin:.3rem 0 .5rem; padding-left:1.3rem}
+.partner{background:#f5f6f8; border:1px solid var(--shy); border-radius:12px; padding:1.3rem 1.6rem; margin:2rem 0; max-width:72ch}
+.partner h2{margin:0 0 .3rem}
+.partner .kicker{color:var(--ink)}
 
 /* Kontakt-Panel */
 .kontaktpanel{background:var(--sec); margin-top:3rem; padding:2.2rem 0}
